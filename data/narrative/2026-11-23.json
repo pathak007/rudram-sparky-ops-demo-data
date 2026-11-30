@@ -1,0 +1,53 @@
+{
+  "week_starting": "2026-11-23",
+  "generated": "2026-11-30 09:15",
+  "model": "claude-sonnet-5-5",
+  "as_at": "2026-11-29",
+  "facts": [
+    "Business: Tuart Line Electrical Pty Ltd, a Perth electrical contractor (a sparky business). The week is Monday 23 Nov to Sunday 29 Nov 2026.",
+    "Jobs completed this week: 63, down 8 on last week. Goal: 60 jobs finished a week. Status: On target. Best week in the last 12: 74.",
+    "New enquiries this week: 122, up 12 on last week. Goal: 90 new enquiries a week. Status: On target. This is the best week in the last 12.",
+    "Median first reply this week: 1.6 hrs, down 0.1 hrs on last week. Goal: Half hear back within 2 hours. Status: On target. Best week in the last 12: 1.6 hrs.",
+    "Quote win rate this week: 44%, down 9 pts on last week. Goal: Win nearly 1 in 2 quotes. Status: Watch. Best week in the last 12: 53%.",
+    "Team utilisation this week: 77%, down 6 pts on last week. Goal: 70% to 82% on the tools. Status: On target. Best week in the last 12: 75%.",
+    "Callback rate this week: 5%, down 2 pts on last week. Goal: Under 3 in 100 jobs come back. Status: Off target. Best week in the last 12: 2%.",
+    "Average job value this week: $563, down $36 on last week. Goal: $550 average job. Status: On target. Best week in the last 12: $667.",
+    "On-time arrival this week: 90%. Goal: 85% on site within 30 mins of booking. Status: On target.",
+    "Actual vs estimated hours this week: +3%. Goal: Jobs finish within 5% of the estimate. Status: On target.",
+    "Last 12 weeks: 62% of enquiries got a first reply within 4 hrs (goal: 8 in 10 enquiries answered within 4 hours).",
+    "Last 12 weeks: quotes answered within 4 hrs won 51%; quotes answered later won 19%.",
+    "Last 12 weeks: median first reply on Mondays 3.0 hrs, against 1.3 hrs Tuesday to Friday.",
+    "Last 12 weeks: 78% of weekday enquiries arriving after 3pm waited over 4 hrs for a reply, against 9% of those arriving 7am to 3pm.",
+    "Last 12 weeks: quote turnaround averaged 3.6 days (goal: Quotes out within 3 days).",
+    "Last 12 weeks: quote value won $159K, lost $231K.",
+    "Last 12 weeks, quote win rate by source: highest Referral at 56%, lowest Lead site at 24%.",
+    "Last 12 weeks, quote win rate by job type: highest Fault finding at 75%, lowest Smoke alarms at 25%.",
+    "Last 12 weeks, why quotes were lost: No reply from customer 94, Price 81, Went with another electrician 58, Job postponed or cancelled 36, We were too slow to get back 26.",
+    "Last 12 weeks, actual vs estimated hours: Switchboard upgrade +25%, Fault finding +11% (the job types furthest over estimate)."
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "raw": "{\"points\": [{\"figure\": \"44%\", \"headline\": \"Quote win rate slid to 44%\", \"body\": \"Down 9 pts on last week, even though enquiries hit 122, their best week in 12. More work coming in, fewer quotes turning into jobs.\"}, {\"figure\": \"51% vs 19%\", \"headline\": \"Fast quote replies win far more jobs\", \"body\": \"Over 12 weeks, quotes answered within 4 hrs won 51%, later ones only 19%. Afternoon and Monday enquiries are the ones going cold.\"}, {\"figure\": \"78%\", \"headline\": \"Clear the inbox before knocking off\", \"body\": \"78% of afternoon enquiries wait too long for a reply. Give one person the inbox before finish each day, and first thing Monday.\"}]}",
+      "problems": []
+    }
+  ],
+  "published": true,
+  "points": [
+    {
+      "figure": "44%",
+      "headline": "Quote win rate slid to 44%",
+      "body": "Down 9 pts on last week, even though enquiries hit 122, their best week in 12. More work coming in, fewer quotes turning into jobs."
+    },
+    {
+      "figure": "51% vs 19%",
+      "headline": "Fast quote replies win far more jobs",
+      "body": "Over 12 weeks, quotes answered within 4 hrs won 51%, later ones only 19%. Afternoon and Monday enquiries are the ones going cold."
+    },
+    {
+      "figure": "78%",
+      "headline": "Clear the inbox before knocking off",
+      "body": "78% of afternoon enquiries wait too long for a reply. Give one person the inbox before finish each day, and first thing Monday."
+    }
+  ]
+}
