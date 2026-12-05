@@ -1,11 +1,11 @@
 {
   "industry": "electrical",
   "business": "Tuart Line Electrical Pty Ltd",
-  "as_at": "2026-12-03",
+  "as_at": "2026-12-04",
   "report_week_start": "2026-11-23",
   "report_week_end": "2026-11-29",
   "trend_start": "2026-09-07",
-  "generated": "2026-12-04 04:08",
+  "generated": "2026-12-05 09:41",
   "rules_failed": [],
   "kpis": {
     "Jobs Completed": {
@@ -249,16 +249,16 @@
       "is_best_week": false
     },
     "Overdue Invoices": {
-      "value": 20.0,
-      "status": "Watch",
-      "display": "20",
+      "value": 21.0,
+      "status": "Off target",
+      "display": "21",
       "as_at": true,
       "goal": "No more than 15 invoices overdue",
       "goal_kind": "Everyday"
     },
     "Backlog Days": {
-      "value": 8.4938,
-      "display": "8.5 days",
+      "value": 8.6075,
+      "display": "8.6 days",
       "as_at": true,
       "goal": "3 to 8 days of work booked ahead",
       "goal_kind": "Everyday",
@@ -274,32 +274,32 @@
     }
   },
   "snapshot": {
-    "Backlog Days": 8.4938,
-    "Backlog Hours": 339.75,
+    "Backlog Days": 8.6075,
+    "Backlog Hours": 344.3,
     "Unassigned Jobs": 29.0,
-    "Open Quotes": 130.0,
-    "Open Quote Value": 111900.0,
-    "Stale Quotes": 21.0,
-    "Overdue Invoices": 20.0,
+    "Open Quotes": 140.0,
+    "Open Quote Value": 119665.0,
+    "Stale Quotes": 20.0,
+    "Overdue Invoices": 21.0,
     "Compliance Overdue": 5.0,
     "jobs_by_status": {
       "Scheduled": 46,
       "Booked, not yet scheduled": 29,
-      "On hold, waiting on parts": 5,
       "In progress": 5,
-      "On hold, waiting on customer": 4
+      "On hold, waiting on parts": 4,
+      "On hold, waiting on customer": 3
     },
     "quote_ageing": {
-      "0 to 7 days": 59,
-      "8 to 14 days": 23,
-      "15 to 30 days": 27,
-      "Over 30 days": 21
+      "0 to 7 days": 68,
+      "8 to 14 days": 22,
+      "15 to 30 days": 30,
+      "Over 30 days": 20
     },
     "quote_ageing_value": {
-      "0 to 7 days": 47635.0,
-      "8 to 14 days": 20500.0,
-      "15 to 30 days": 21995.0,
-      "Over 30 days": 21770.0
+      "0 to 7 days": 54470.0,
+      "8 to 14 days": 18670.0,
+      "15 to 30 days": 25080.0,
+      "Over 30 days": 21445.0
     },
     "Test and Tag Due 30 Days": 4.0
   },
@@ -647,13 +647,13 @@
     "callback_rate_by_lead": {
       "Dave": 0.0315,
       "Liam": 0.0176,
-      "Jake": 0.0202,
+      "Jake": 0.0201,
       "Mitch": 0.0288,
       "Ravi": 0.0223,
-      "Connor": 0.098,
+      "Connor": 0.0977,
       "Hamish": 0.0216
     },
     "utilisation_12wk": 0.7342,
-    "turnover_12m": 1714769.11
+    "turnover_12m": 1715011.15
   }
 }
