@@ -1,11 +1,11 @@
 {
   "industry": "electrical",
   "business": "Tuart Line Electrical Pty Ltd",
-  "as_at": "2026-12-07",
+  "as_at": "2026-12-08",
   "report_week_start": "2026-11-30",
   "report_week_end": "2026-12-06",
   "trend_start": "2026-09-14",
-  "generated": "2026-12-08 14:25",
+  "generated": "2026-12-09 12:04",
   "rules_failed": [],
   "kpis": {
     "Jobs Completed": {
@@ -249,59 +249,59 @@
       "is_best_week": false
     },
     "Overdue Invoices": {
-      "value": 22.0,
+      "value": 23.0,
       "status": "Off target",
-      "display": "22",
+      "display": "23",
       "as_at": true,
       "goal": "No more than 15 invoices overdue",
       "goal_kind": "Everyday"
     },
     "Backlog Days": {
-      "value": 9.8863,
-      "display": "9.9 days",
+      "value": 9.7412,
+      "display": "9.7 days",
       "as_at": true,
       "goal": "3 to 8 days of work booked ahead",
       "goal_kind": "Everyday",
       "status": "Above band"
     },
     "Compliance Overdue": {
-      "value": 4.0,
-      "display": "4",
+      "value": 5.0,
+      "display": "5",
       "as_at": true,
       "goal": "No more than 2 overdue",
       "goal_kind": "Everyday",
-      "status": "Watch"
+      "status": "Off target"
     }
   },
   "snapshot": {
-    "Backlog Days": 9.8863,
-    "Backlog Hours": 395.45,
-    "Unassigned Jobs": 31.0,
-    "Open Quotes": 139.0,
-    "Open Quote Value": 118575.0,
+    "Backlog Days": 9.7412,
+    "Backlog Hours": 389.65,
+    "Unassigned Jobs": 29.0,
+    "Open Quotes": 132.0,
+    "Open Quote Value": 112745.0,
     "Stale Quotes": 20.0,
-    "Overdue Invoices": 22.0,
-    "Compliance Overdue": 4.0,
+    "Overdue Invoices": 23.0,
+    "Compliance Overdue": 5.0,
     "jobs_by_status": {
       "Scheduled": 50,
-      "Booked, not yet scheduled": 31,
-      "In progress": 5,
-      "On hold, waiting on parts": 5,
-      "On hold, waiting on customer": 5
+      "Booked, not yet scheduled": 29,
+      "On hold, waiting on parts": 6,
+      "On hold, waiting on customer": 6,
+      "In progress": 4
     },
     "quote_ageing": {
-      "0 to 7 days": 60,
-      "8 to 14 days": 25,
-      "15 to 30 days": 34,
+      "0 to 7 days": 58,
+      "8 to 14 days": 19,
+      "15 to 30 days": 35,
       "Over 30 days": 20
     },
     "quote_ageing_value": {
-      "0 to 7 days": 48595.0,
-      "8 to 14 days": 22450.0,
-      "15 to 30 days": 28495.0,
+      "0 to 7 days": 45790.0,
+      "8 to 14 days": 16460.0,
+      "15 to 30 days": 31460.0,
       "Over 30 days": 19035.0
     },
-    "Test and Tag Due 30 Days": 4.0
+    "Test and Tag Due 30 Days": 3.0
   },
   "trend": [
     {
@@ -641,19 +641,19 @@
       "2026-11-23": 4.35,
       "2026-11-30": 4.2381
     },
-    "test_and_tag_due_30_days": 4
+    "test_and_tag_due_30_days": 3
   },
   "story": {
     "callback_rate_by_lead": {
-      "Dave": 0.0315,
+      "Dave": 0.0312,
       "Liam": 0.0175,
-      "Jake": 0.0201,
-      "Mitch": 0.0287,
+      "Jake": 0.02,
+      "Mitch": 0.0286,
       "Ravi": 0.0222,
-      "Connor": 0.0975,
-      "Hamish": 0.0215
+      "Connor": 0.0972,
+      "Hamish": 0.0214
     },
     "utilisation_12wk": 0.7351,
-    "turnover_12m": 1718231.54
+    "turnover_12m": 1719299.03
   }
 }
