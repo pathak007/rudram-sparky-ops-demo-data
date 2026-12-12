@@ -1,4 +1,4 @@
-Tuart Line Electrical Pty Ltd  |  Week of 30 Nov 2026 · demo on synthetic data · updated daily  |  report week 2026-11-30 to 2026-12-06  |  as at 2026-12-10  |  generated 2026-12-11 17:40
+Tuart Line Electrical Pty Ltd  |  Week of 30 Nov 2026 · demo on synthetic data · updated daily  |  report week 2026-11-30 to 2026-12-06  |  as at 2026-12-11  |  generated 2026-12-12 18:05
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
@@ -22,7 +22,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 30 Nov 2026 · demo on synthetic data 
        First-Time Fix %                      94%   last week        92%   On target
        Average Rating                        4.2   last week        4.3   Off target
   TILE Average Job Value                    $570   (money tile 1 of 3)
-  TILE Overdue Invoices (as at)               26   Off target  (money tile 3 of 3, a count)
+  TILE Overdue Invoices (as at)               25   Off target  (money tile 3 of 3, a count)
 
   Goals over the last 12 weeks (weeks on target, best week, this week):
     Everyday 60 jobs finished a week                                         9/12   best        74   now        62
@@ -55,14 +55,14 @@ Tuart Line Electrical Pty Ltd  |  Week of 30 Nov 2026 · demo on synthetic data 
   Win rate by source:    Referral 56%, Repeat customer 48%, Builder 43%, Property manager 36%, Google / website 36%, Lead site 25%
   Win rate when answered within 4 hrs 51% (332 decided) vs slower 19% (171 decided)
   Quote value won $160.9K vs lost $246.3K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 52, 8 to 14 days 18, 15 to 30 days 39, Over 30 days 18  ·  127 open worth $104.9K
+  Open quotes ageing (as at): 0 to 7 days 47, 8 to 14 days 24, 15 to 30 days 36, Over 30 days 21  ·  128 open worth $104.6K
   Lost reasons:          No reply from customer 95, Price 80, Went with another electrician 57, Job postponed or cancelled 40, We were too slow to get back 29
 
 ==============================================================================
 3. JOBS & SCHEDULE  ·  Are jobs getting done on time?
 ==============================================================================
-  Open jobs by status (as at): Scheduled 49, Booked, not yet scheduled 27, On hold, waiting on customer 5, On hold, waiting on parts 4, In progress 4
-  Backlog 8.9 days (356 hrs at 40 hrs a day) · unassigned 27 · compliance overdue 4
+  Open jobs by status (as at): Scheduled 42, Booked, not yet scheduled 25, On hold, waiting on customer 6, On hold, waiting on parts 5, In progress 4
+  Backlog 8.1 days (326 hrs at 40 hrs a day) · unassigned 25 · compliance overdue 3
   On-time arrival: this week 73%, last 12 weeks 85%
   Actual vs estimated hours by job type: Switchboard upgrade +24%, Fault finding +11%, Commercial maintenance visit +6%, Ceiling fans & aircon circuits +2%, Solar & battery related +1%, Power points & lighting -1%, Smoke alarms -3%, EV charger install -5%, Test & tag -10%, Data & cabling -10%
   Jobs by suburb (top 8): Bayswater 41, Morley 39, Malaga 37, Beechboro 36, Dianella 36, Balcatta 31, Inglewood 31, Mirrabooka 31
@@ -87,17 +87,17 @@ Tuart Line Electrical Pty Ltd  |  Week of 30 Nov 2026 · demo on synthetic data 
   Callback rate by job type (12 weeks): Solar & battery related 10.3%, Fault finding 9.3%, EV charger install 7.5%, Power points & lighting 1.7%, Ceiling fans & aircon circuits 1.2%, Smoke alarms 0.9%, Commercial maintenance visit 0.0%, Data & cabling 0.0%, Switchboard upgrade 0.0%, Test & tag 0.0%
   Callback rate by electrician (12 weeks): Connor 10.9%, Ravi 4.8%, Dave 3.8%, Jake 3.6%, Mitch 2.7%, Hamish 1.8%, Liam 0.0%
   Average rating by week: 09-14 4.4, 09-21 4.4, 09-28 4.6, 10-05 4.6, 10-12 4.6, 10-19 4.4, 10-26 4.5, 11-02 4.5, 11-09 4.4, 11-16 4.6, 11-23 4.3, 11-30 4.2
-  Notices of Completion overdue (as at): 4  ·  test and tag recalls due in the next 30 days: 3
+  Notices of Completion overdue (as at): 3  ·  test and tag recalls due in the next 30 days: 3
 
 ==============================================================================
 RECONCILIATION RULES R1 to R7
 ==============================================================================
-  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1215 won quotes, 3075 direct bookings, 4478 valued jobs; problems 0/0/0)
-  [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4598 arrivals; problems 0/0)
-  [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4590 jobs, max diff 0.000)
-  [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2873 staff-days; on-site match True, travel within True, within paid True)
+  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1216 won quotes, 3079 direct bookings, 4486 valued jobs; problems 0/0/0)
+  [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4611 arrivals; problems 0/0)
+  [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4602 jobs, max diff 0.000)
+  [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2880 staff-days; on-site match True, travel within True, within paid True)
   [PASS] R5 Every callback points to a completed, earlier parent job (153 callbacks; problems 0)
-  [PASS] R6 Compliance lodged only where required, never before completion (2691 lodged; problems 0)
+  [PASS] R6 Compliance lodged only where required, never before completion (2698 lodged; problems 0)
   [PASS] R7 Nothing already published changes (append-only check against the previous files) (checked 8 tables against published)
 
 ==============================================================================
@@ -109,8 +109,8 @@ STORY CHECKS (the planted patterns must stay visible; warnings, not failures)
   Fans & aircon share of enquiries: summer 27% vs winter 7%
   Commercial enquiries a week: May to Jun 24.8 vs rest of year 15.5
   Team utilisation, last 12 weeks: 74%
-  Work completed in the last 12 months: $1,721.3K ex GST
-  Jobs on hold for parts now: 4
+  Work completed in the last 12 months: $1,722.6K ex GST
+  Jobs on hold for parts now: 5
   No story warnings
 
   Metrics written to data-repo/data/metrics.json
