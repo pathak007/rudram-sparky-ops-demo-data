@@ -1,11 +1,11 @@
 {
   "industry": "electrical",
   "business": "Tuart Line Electrical Pty Ltd",
-  "as_at": "2026-12-11",
+  "as_at": "2026-12-12",
   "report_week_start": "2026-11-30",
   "report_week_end": "2026-12-06",
   "trend_start": "2026-09-14",
-  "generated": "2026-12-12 18:05",
+  "generated": "2026-12-13 15:55",
   "rules_failed": [],
   "kpis": {
     "Jobs Completed": {
@@ -249,16 +249,16 @@
       "is_best_week": false
     },
     "Overdue Invoices": {
-      "value": 25.0,
+      "value": 24.0,
       "status": "Off target",
-      "display": "25",
+      "display": "24",
       "as_at": true,
       "goal": "No more than 15 invoices overdue",
       "goal_kind": "Everyday"
     },
     "Backlog Days": {
-      "value": 8.1412,
-      "display": "8.1 days",
+      "value": 8.3475,
+      "display": "8.3 days",
       "as_at": true,
       "goal": "3 to 8 days of work booked ahead",
       "goal_kind": "Everyday",
@@ -274,32 +274,32 @@
     }
   },
   "snapshot": {
-    "Backlog Days": 8.1412,
-    "Backlog Hours": 325.65,
+    "Backlog Days": 8.3475,
+    "Backlog Hours": 333.9,
     "Unassigned Jobs": 25.0,
-    "Open Quotes": 128.0,
-    "Open Quote Value": 104565.0,
-    "Stale Quotes": 21.0,
-    "Overdue Invoices": 25.0,
+    "Open Quotes": 126.0,
+    "Open Quote Value": 102020.0,
+    "Stale Quotes": 18.0,
+    "Overdue Invoices": 24.0,
     "Compliance Overdue": 3.0,
     "jobs_by_status": {
-      "Scheduled": 42,
+      "Scheduled": 45,
       "Booked, not yet scheduled": 25,
       "On hold, waiting on customer": 6,
       "On hold, waiting on parts": 5,
       "In progress": 4
     },
     "quote_ageing": {
-      "0 to 7 days": 47,
-      "8 to 14 days": 24,
-      "15 to 30 days": 36,
-      "Over 30 days": 21
+      "0 to 7 days": 42,
+      "8 to 14 days": 29,
+      "15 to 30 days": 37,
+      "Over 30 days": 18
     },
     "quote_ageing_value": {
-      "0 to 7 days": 35310.0,
-      "8 to 14 days": 18425.0,
-      "15 to 30 days": 31525.0,
-      "Over 30 days": 19305.0
+      "0 to 7 days": 32305.0,
+      "8 to 14 days": 21260.0,
+      "15 to 30 days": 32355.0,
+      "Over 30 days": 16100.0
     },
     "Test and Tag Due 30 Days": 3.0
   },
@@ -654,6 +654,6 @@
       "Hamish": 0.0211
     },
     "utilisation_12wk": 0.7351,
-    "turnover_12m": 1722632.54
+    "turnover_12m": 1718119.66
   }
 }
