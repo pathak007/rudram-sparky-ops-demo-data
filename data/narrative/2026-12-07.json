@@ -1,0 +1,53 @@
+{
+  "week_starting": "2026-12-07",
+  "generated": "2026-12-14 16:34",
+  "model": "claude-sonnet-5-5",
+  "as_at": "2026-12-13",
+  "facts": [
+    "Business: Tuart Line Electrical Pty Ltd, a Perth electrical contractor (a sparky business). The week is Monday 7 Dec to Sunday 13 Dec 2026.",
+    "Jobs completed this week: 56, down 6 on last week. Goal: 60 jobs finished a week. Status: Watch. Best week in the last 12: 74.",
+    "New enquiries this week: 79, down 28 on last week. Goal: 90 new enquiries a week. Status: Off target. Best week in the last 12: 122.",
+    "Median first reply this week: 1.6 hrs, down 0.2 hrs on last week. Goal: Half hear back within 2 hours. Status: On target. This is the best week in the last 12.",
+    "Quote win rate this week: 31%, down 1 pt on last week. Goal: Win nearly 1 in 2 quotes. Status: Off target. Best week in the last 12: 53%.",
+    "Team utilisation this week: 76%, the same as last week. Goal: 70% to 82% on the tools. Status: On target. Best week in the last 12: 75%.",
+    "Callback rate this week: 4%, down 3 pts on last week. Goal: Under 3 in 100 jobs come back. Status: Watch. Best week in the last 12: 2%.",
+    "Average job value this week: $606, up $36 on last week. Goal: $550 average job. Status: On target. Best week in the last 12: $636.",
+    "On-time arrival this week: 80%. Goal: 85% on site within 30 mins of booking. Status: Watch.",
+    "Actual vs estimated hours this week: +12%. Goal: Jobs finish within 5% of the estimate. Status: Off target.",
+    "Last 12 weeks: 63% of enquiries got a first reply within 4 hrs (goal: 8 in 10 enquiries answered within 4 hours).",
+    "Last 12 weeks: quotes answered within 4 hrs won 51%; quotes answered later won 17%.",
+    "Last 12 weeks: median first reply on Mondays 2.8 hrs, against 1.2 hrs Tuesday to Friday.",
+    "Last 12 weeks: 77% of weekday enquiries arriving after 3pm waited over 4 hrs for a reply, against 9% of those arriving 7am to 3pm.",
+    "Last 12 weeks: quote turnaround averaged 3.6 days (goal: Quotes out within 3 days).",
+    "Last 12 weeks: quote value won $163K, lost $268K.",
+    "Last 12 weeks, quote win rate by source: highest Referral at 56%, lowest Lead site at 24%.",
+    "Last 12 weeks, quote win rate by job type: highest Fault finding at 71%, lowest Smoke alarms at 29%.",
+    "Last 12 weeks, why quotes were lost: No reply from customer 96, Price 86, Went with another electrician 61, Job postponed or cancelled 47, We were too slow to get back 30.",
+    "Last 12 weeks, actual vs estimated hours: Switchboard upgrade +27%, Fault finding +12% (the job types furthest over estimate)."
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "raw": "{\"points\": [{\"figure\": \"79\", \"headline\": \"New enquiries dropped sharply this week\", \"body\": \"Enquiries fell to 79, down 28 on last week and short of the 90 goal. Fewer enquiries now means fewer jobs in a few weeks.\"}, {\"figure\": \"77% vs 9%\", \"headline\": \"Afternoon enquiries sit unanswered too long\", \"body\": \"77% of weekday enquiries arriving after 3pm waited over 4 hrs for a reply, against 9% of those arriving earlier in the day.\"}, {\"figure\": \"51% vs 17%\", \"headline\": \"Roster someone to reply late afternoons\", \"body\": \"Roster someone to answer late enquiries before knocking off, and cover the inbox first thing Monday. Fast replies won 51% of quotes, slow 17%.\"}]}",
+      "problems": []
+    }
+  ],
+  "published": true,
+  "points": [
+    {
+      "figure": "79",
+      "headline": "New enquiries dropped sharply this week",
+      "body": "Enquiries fell to 79, down 28 on last week and short of the 90 goal. Fewer enquiries now means fewer jobs in a few weeks."
+    },
+    {
+      "figure": "77% vs 9%",
+      "headline": "Afternoon enquiries sit unanswered too long",
+      "body": "77% of weekday enquiries arriving after 3pm waited over 4 hrs for a reply, against 9% of those arriving earlier in the day."
+    },
+    {
+      "figure": "51% vs 17%",
+      "headline": "Roster someone to reply late afternoons",
+      "body": "Roster someone to answer late enquiries before knocking off, and cover the inbox first thing Monday. Fast replies won 51% of quotes, slow 17%."
+    }
+  ]
+}

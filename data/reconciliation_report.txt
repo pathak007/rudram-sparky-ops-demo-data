@@ -1,103 +1,103 @@
-Tuart Line Electrical Pty Ltd  |  Week of 30 Nov 2026 · demo on synthetic data · updated daily  |  report week 2026-11-30 to 2026-12-06  |  as at 2026-12-12  |  generated 2026-12-13 15:55
+Tuart Line Electrical Pty Ltd  |  Week of 7 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-07 to 2026-12-13  |  as at 2026-12-13  |  generated 2026-12-14 16:34
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
 ==============================================================================
-  TILE Jobs Completed                         62   last week         63   On target
-  TILE Enquiries                             107   last week        122   On target
-  TILE Median First Response (hrs)       1.7 hrs   last week    1.6 hrs   On target
-  TILE Quote Win Rate                        32%   last week        44%   Off target
-  TILE Team Utilisation %                    77%   last week        77%   On target
-  TILE Callback Rate                          6%   last week         5%   Off target
-       % Responded Within Target             66%   last week        66%   Off target
-       Quote Turnaround (days)          3.7 days   last week   3.8 days   Off target
-       On-Time Arrival %                     73%   last week        90%   Off target
-       Est vs Actual Hours %                  3%   last week         3%   On target
-       Average Job Value                    $570   last week       $563   On target
-       Quotes Sent                            68   last week         55   
-       Quote Win Rate (Value)                29%   last week        45%   
-       Travel Share %                        17%   last week        14%   Off target
-       Overtime Hours                   20.9 hrs   last week   17.7 hrs   Watch
-       Jobs per Electrician per Day          2.9   last week        2.7   On target
-       First-Time Fix %                      94%   last week        92%   On target
-       Average Rating                        4.2   last week        4.3   Off target
-  TILE Average Job Value                    $570   (money tile 1 of 3)
+  TILE Jobs Completed                         56   last week         62   Watch
+  TILE Enquiries                              79   last week        107   Off target
+  TILE Median First Response (hrs)       1.6 hrs   last week    1.7 hrs   On target
+  TILE Quote Win Rate                        31%   last week        32%   Off target
+  TILE Team Utilisation %                    76%   last week        77%   On target
+  TILE Callback Rate                          4%   last week         6%   Watch
+       % Responded Within Target             67%   last week        66%   Off target
+       Quote Turnaround (days)          3.7 days   last week   3.7 days   Off target
+       On-Time Arrival %                     80%   last week        73%   Watch
+       Est vs Actual Hours %                 12%   last week         3%   Off target
+       Average Job Value                    $606   last week       $570   On target
+       Quotes Sent                            49   last week         68   
+       Quote Win Rate (Value)                24%   last week        29%   
+       Travel Share %                        14%   last week        17%   On target
+       Overtime Hours                   22.0 hrs   last week   20.9 hrs   Watch
+       Jobs per Electrician per Day          2.5   last week        2.9   Watch
+       First-Time Fix %                      93%   last week        94%   Watch
+       Average Rating                        4.4   last week        4.2   Watch
+  TILE Average Job Value                    $606   (money tile 1 of 3)
   TILE Overdue Invoices (as at)               24   Off target  (money tile 3 of 3, a count)
 
   Goals over the last 12 weeks (weeks on target, best week, this week):
-    Everyday 60 jobs finished a week                                         9/12   best        74   now        62
-    Everyday 90 new enquiries a week                                        10/12   best       122   now       107
-    Everyday Half hear back within 2 hours                                   7/12   best   1.6 hrs   now   1.7 hrs
-    Stretch  8 in 10 enquiries answered within 4 hours                       0/12   best       70%   now       66%
-    Stretch  Win nearly 1 in 2 quotes                                        4/12   best       53%   now       32%
+    Everyday 60 jobs finished a week                                         8/12   best        74   now        56
+    Everyday 90 new enquiries a week                                        10/12   best       122   now        79
+    Everyday Half hear back within 2 hours                                   8/12   best   1.6 hrs   now   1.6 hrs
+    Stretch  8 in 10 enquiries answered within 4 hours                       0/12   best       70%   now       67%
+    Stretch  Win nearly 1 in 2 quotes                                        4/12   best       53%   now       31%
     Stretch  Quotes out within 3 days                                        0/12   best  3.2 days   now  3.7 days
-    Everyday 70% to 82% on the tools                                         9/12   best       75%   now       77%
-    Everyday Under 3 in 100 jobs come back                                   3/12   best        2%   now        6%
-    Everyday 85% on site within 30 mins of booking                           8/12   best       91%   now       73%
-    Everyday Jobs finish within 5% of the estimate                           9/12   best       -2%   now        3%
-    Everyday $550 average job                                               10/12   best      $636   now      $570
-    Everyday Less than 15% of paid time on the road                          7/12   best       13%   now       17%
-    Everyday Under 20 hrs overtime a week, whole team                        8/12   best   7.3 hrs   now  20.9 hrs
-    Everyday 2.5 jobs per electrician per day                               10/12   best       3.0   now       2.9
-    Everyday Fixed first time on 93 in 100 jobs                              7/12   best       97%   now       94%
-    Everyday 4.5 stars or better from customers                              5/12   best       4.6   now       4.2
-  12-week trend, jobs completed: 09-14 60, 09-21 62, 09-28 49, 10-05 70, 10-12 56, 10-19 56, 10-26 62, 11-02 74, 11-09 69, 11-16 71, 11-23 63, 11-30 62
+    Everyday 70% to 82% on the tools                                         9/12   best       75%   now       76%
+    Everyday Under 3 in 100 jobs come back                                   2/12   best        2%   now        4%
+    Everyday 85% on site within 30 mins of booking                           8/12   best       91%   now       80%
+    Everyday Jobs finish within 5% of the estimate                           8/12   best       -2%   now       12%
+    Everyday $550 average job                                               10/12   best      $636   now      $606
+    Everyday Less than 15% of paid time on the road                          8/12   best       13%   now       14%
+    Everyday Under 20 hrs overtime a week, whole team                        7/12   best   7.3 hrs   now  22.0 hrs
+    Everyday 2.5 jobs per electrician per day                                9/12   best       3.0   now       2.5
+    Everyday Fixed first time on 93 in 100 jobs                              7/12   best       97%   now       93%
+    Everyday 4.5 stars or better from customers                              5/12   best       4.6   now       4.4
+  12-week trend, jobs completed: 09-21 62, 09-28 49, 10-05 70, 10-12 56, 10-19 56, 10-26 62, 11-02 74, 11-09 69, 11-16 71, 11-23 63, 11-30 62, 12-07 56
 
 ==============================================================================
-2. ENQUIRIES & QUOTES  ·  Are we winning the work we are offered?  (last 12 weeks: 2026-09-14 to 2026-12-06)
+2. ENQUIRIES & QUOTES  ·  Are we winning the work we are offered?  (last 12 weeks: 2026-09-21 to 2026-12-13)
 ==============================================================================
-  Enquiries by source:   Google / website 315, Lead site 271, Repeat customer 271, Referral 161, Property manager 133, Builder 97
-  Enquiries by job type: Power points & lighting 255, Fault finding 236, Ceiling fans & aircon circuits 196, Smoke alarms 144, Switchboard upgrade 118, EV charger install 101, Solar & battery related 99, Data & cabling 53, Test & tag 46
-  Response time bands:   Under 1 hr 385, 1 to 2 hrs 267, 2 to 4 hrs 126, 4 to 8 hrs 27, 8 to 24 hrs 299, Over 24 hrs 144, No reply yet 0
-  Median response Mondays 2.9 hrs vs Tue to Fri 1.3 hrs; over target: after 3pm 78%, 7am to 3pm 9%
-  Quote turnaround: average 3.6 days, 0 days 73, 1 days 65, 2 days 79, 3 days 71, 4 days 58, 5 days 70, 6 days 78, 7 days 31
-  Win rate by job type:  Fault finding 75%, Ceiling fans & aircon circuits 47%, Test & tag 45%, Data & cabling 41%, Switchboard upgrade 40%, Power points & lighting 38%, Solar & battery related 36%, EV charger install 34%, Smoke alarms 27%
-  Win rate by source:    Referral 56%, Repeat customer 48%, Builder 43%, Property manager 36%, Google / website 36%, Lead site 25%
-  Win rate when answered within 4 hrs 51% (332 decided) vs slower 19% (171 decided)
-  Quote value won $160.9K vs lost $246.3K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 42, 8 to 14 days 29, 15 to 30 days 37, Over 30 days 18  ·  126 open worth $102.0K
-  Lost reasons:          No reply from customer 95, Price 80, Went with another electrician 57, Job postponed or cancelled 40, We were too slow to get back 29
+  Enquiries by source:   Google / website 308, Lead site 269, Repeat customer 268, Referral 165, Property manager 132, Builder 96
+  Enquiries by job type: Power points & lighting 251, Fault finding 228, Ceiling fans & aircon circuits 205, Smoke alarms 144, Switchboard upgrade 120, EV charger install 101, Solar & battery related 90, Data & cabling 52, Test & tag 47
+  Response time bands:   Under 1 hr 387, 1 to 2 hrs 269, 2 to 4 hrs 122, 4 to 8 hrs 26, 8 to 24 hrs 289, Over 24 hrs 134, No reply yet 11
+  Median response Mondays 2.8 hrs vs Tue to Fri 1.2 hrs; over target: after 3pm 77%, 7am to 3pm 9%
+  Quote turnaround: average 3.6 days, 0 days 71, 1 days 69, 2 days 77, 3 days 69, 4 days 59, 5 days 72, 6 days 77, 7 days 31
+  Win rate by job type:  Fault finding 71%, Ceiling fans & aircon circuits 46%, Test & tag 45%, Power points & lighting 42%, Switchboard upgrade 40%, Data & cabling 35%, EV charger install 35%, Solar & battery related 29%, Smoke alarms 29%
+  Win rate by source:    Referral 56%, Repeat customer 48%, Builder 42%, Google / website 36%, Property manager 35%, Lead site 24%
+  Win rate when answered within 4 hrs 51% (348 decided) vs slower 17% (179 decided)
+  Quote value won $163.1K vs lost $267.8K  (money tile 2 of 3)
+  Open quotes ageing (as at): 0 to 7 days 42, 8 to 14 days 27, 15 to 30 days 41, Over 30 days 17  ·  127 open worth $106.6K
+  Lost reasons:          No reply from customer 96, Price 86, Went with another electrician 61, Job postponed or cancelled 47, We were too slow to get back 30
 
 ==============================================================================
 3. JOBS & SCHEDULE  ·  Are jobs getting done on time?
 ==============================================================================
-  Open jobs by status (as at): Scheduled 45, Booked, not yet scheduled 25, On hold, waiting on customer 6, On hold, waiting on parts 5, In progress 4
-  Backlog 8.3 days (334 hrs at 40 hrs a day) · unassigned 25 · compliance overdue 3
-  On-time arrival: this week 73%, last 12 weeks 85%
-  Actual vs estimated hours by job type: Switchboard upgrade +24%, Fault finding +11%, Commercial maintenance visit +6%, Ceiling fans & aircon circuits +2%, Solar & battery related +1%, Power points & lighting -1%, Smoke alarms -3%, EV charger install -5%, Test & tag -10%, Data & cabling -10%
-  Jobs by suburb (top 8): Bayswater 41, Morley 39, Malaga 37, Beechboro 36, Dianella 36, Balcatta 31, Inglewood 31, Mirrabooka 31
+  Open jobs by status (as at): Scheduled 47, Booked, not yet scheduled 25, On hold, waiting on customer 6, On hold, waiting on parts 5, In progress 4
+  Backlog 8.5 days (340 hrs at 40 hrs a day) · unassigned 25 · compliance overdue 3
+  On-time arrival: this week 80%, last 12 weeks 85%
+  Actual vs estimated hours by job type: Switchboard upgrade +27%, Fault finding +12%, Ceiling fans & aircon circuits +3%, Solar & battery related +3%, Commercial maintenance visit +2%, Data & cabling -0%, Power points & lighting -1%, Smoke alarms -4%, EV charger install -4%, Test & tag -10%
+  Jobs by suburb (top 8): Bayswater 40, Morley 40, Dianella 39, Malaga 38, Beechboro 33, Balcatta 32, Mirrabooka 32, Scarborough 31
 
 ==============================================================================
 4. TEAM & UTILISATION  ·  Is the team busy on the right things?  (last 12 weeks)
 ==============================================================================
-  Dave     on site    126 of   182 hrs available  util 69%  travel 14%  overtime 0.6 hrs  2.4 jobs a day
-  Liam     on site    275 of   372 hrs available  util 74%  travel 16%  overtime 17.4 hrs  2.7 jobs a day
-  Jake     on site    296 of   372 hrs available  util 79%  travel 16%  overtime 25.1 hrs  2.8 jobs a day
-  Mitch    on site    297 of   372 hrs available  util 80%  travel 16%  overtime 31.1 hrs  2.7 jobs a day
-  Ravi     on site    355 of   448 hrs available  util 79%  travel 15%  overtime 33.6 hrs  2.6 jobs a day
-  Connor   on site    374 of   448 hrs available  util 83%  travel 15%  overtime 47.2 hrs  2.7 jobs a day
-  Hamish   on site    361 of   448 hrs available  util 81%  travel 14%  overtime 35.8 hrs  2.4 jobs a day
-  Josh     on site    256 of   448 hrs available  util 57%  travel 14%  overtime 8.0 hrs
-  Ella     on site    264 of   448 hrs available  util 59%  travel 12%  overtime 6.9 hrs
-  On-site hours by group: Apprentice 520 (20%), Licensed electrician 2,083 (80%)
+  Dave     on site    123 of   182 hrs available  util 67%  travel 14%  overtime 0.6 hrs  2.4 jobs a day
+  Liam     on site    302 of   410 hrs available  util 74%  travel 17%  overtime 19.2 hrs  2.7 jobs a day
+  Jake     on site    297 of   372 hrs available  util 80%  travel 15%  overtime 23.3 hrs  2.7 jobs a day
+  Mitch    on site    303 of   372 hrs available  util 81%  travel 15%  overtime 34.9 hrs  2.7 jobs a day
+  Ravi     on site    323 of   410 hrs available  util 79%  travel 15%  overtime 30.4 hrs  2.6 jobs a day
+  Connor   on site    373 of   448 hrs available  util 83%  travel 15%  overtime 49.0 hrs  2.6 jobs a day
+  Hamish   on site    361 of   448 hrs available  util 80%  travel 15%  overtime 37.0 hrs  2.5 jobs a day
+  Josh     on site    257 of   448 hrs available  util 57%  travel 14%  overtime 10.3 hrs
+  Ella     on site    267 of   448 hrs available  util 59%  travel 12%  overtime 7.6 hrs
+  On-site hours by group: Apprentice 524 (20%), Licensed electrician 2,082 (80%)
 
 ==============================================================================
 5. QUALITY & COMPLIANCE  ·  Are we doing it right first time?
 ==============================================================================
-  Callback rate by job type (12 weeks): Solar & battery related 10.3%, Fault finding 9.3%, EV charger install 7.5%, Power points & lighting 1.7%, Ceiling fans & aircon circuits 1.2%, Smoke alarms 0.9%, Commercial maintenance visit 0.0%, Data & cabling 0.0%, Switchboard upgrade 0.0%, Test & tag 0.0%
-  Callback rate by electrician (12 weeks): Connor 10.9%, Ravi 4.8%, Dave 3.8%, Jake 3.6%, Mitch 2.7%, Hamish 1.8%, Liam 0.0%
-  Average rating by week: 09-14 4.4, 09-21 4.4, 09-28 4.6, 10-05 4.6, 10-12 4.6, 10-19 4.4, 10-26 4.5, 11-02 4.5, 11-09 4.4, 11-16 4.6, 11-23 4.3, 11-30 4.2
-  Notices of Completion overdue (as at): 3  ·  test and tag recalls due in the next 30 days: 3
+  Callback rate by job type (12 weeks): Solar & battery related 10.3%, Fault finding 10.1%, EV charger install 7.9%, Ceiling fans & aircon circuits 2.1%, Power points & lighting 1.2%, Smoke alarms 0.9%, Commercial maintenance visit 0.0%, Data & cabling 0.0%, Switchboard upgrade 0.0%, Test & tag 0.0%
+  Callback rate by electrician (12 weeks): Connor 10.6%, Ravi 5.0%, Jake 4.5%, Dave 3.8%, Mitch 2.8%, Hamish 1.7%, Liam 0.8%
+  Average rating by week: 09-21 4.4, 09-28 4.6, 10-05 4.6, 10-12 4.6, 10-19 4.4, 10-26 4.5, 11-02 4.5, 11-09 4.4, 11-16 4.6, 11-23 4.3, 11-30 4.2, 12-07 4.4
+  Notices of Completion overdue (as at): 3  ·  test and tag recalls due in the next 30 days: 4
 
 ==============================================================================
 RECONCILIATION RULES R1 to R7
 ==============================================================================
-  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1219 won quotes, 3079 direct bookings, 4489 valued jobs; problems 0/0/0)
+  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1221 won quotes, 3079 direct bookings, 4491 valued jobs; problems 0/0/0)
   [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4611 arrivals; problems 0/0)
   [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4602 jobs, max diff 0.000)
   [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2880 staff-days; on-site match True, travel within True, within paid True)
   [PASS] R5 Every callback points to a completed, earlier parent job (153 callbacks; problems 0)
-  [PASS] R6 Compliance lodged only where required, never before completion (2701 lodged; problems 0)
+  [PASS] R6 Compliance lodged only where required, never before completion (2703 lodged; problems 0)
   [PASS] R7 Nothing already published changes (append-only check against the previous files) (checked 8 tables against published)
 
 ==============================================================================
