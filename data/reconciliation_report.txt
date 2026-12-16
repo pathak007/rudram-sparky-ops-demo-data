@@ -1,4 +1,4 @@
-Tuart Line Electrical Pty Ltd  |  Week of 7 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-07 to 2026-12-13  |  as at 2026-12-14  |  generated 2026-12-15 22:38
+Tuart Line Electrical Pty Ltd  |  Week of 7 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-07 to 2026-12-13  |  as at 2026-12-15  |  generated 2026-12-16 16:54
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
@@ -55,14 +55,14 @@ Tuart Line Electrical Pty Ltd  |  Week of 7 Dec 2026 · demo on synthetic data �
   Win rate by source:    Referral 56%, Repeat customer 48%, Builder 42%, Google / website 36%, Property manager 35%, Lead site 24%
   Win rate when answered within 4 hrs 51% (348 decided) vs slower 17% (179 decided)
   Quote value won $163.1K vs lost $267.8K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 41, 8 to 14 days 24, 15 to 30 days 40, Over 30 days 18  ·  123 open worth $102.0K
+  Open quotes ageing (as at): 0 to 7 days 38, 8 to 14 days 32, 15 to 30 days 36, Over 30 days 21  ·  127 open worth $105.7K
   Lost reasons:          No reply from customer 96, Price 86, Went with another electrician 61, Job postponed or cancelled 47, We were too slow to get back 30
 
 ==============================================================================
 3. JOBS & SCHEDULE  ·  Are jobs getting done on time?
 ==============================================================================
-  Open jobs by status (as at): Scheduled 53, Booked, not yet scheduled 24, In progress 6, On hold, waiting on customer 5, On hold, waiting on parts 2
-  Backlog 8.9 days (356 hrs at 40 hrs a day) · unassigned 24 · compliance overdue 2
+  Open jobs by status (as at): Scheduled 50, Booked, not yet scheduled 23, In progress 8, On hold, waiting on customer 4
+  Backlog 8.6 days (343 hrs at 40 hrs a day) · unassigned 23 · compliance overdue 4
   On-time arrival: this week 80%, last 12 weeks 85%
   Actual vs estimated hours by job type: Switchboard upgrade +27%, Fault finding +12%, Ceiling fans & aircon circuits +3%, Solar & battery related +3%, Commercial maintenance visit +2%, Data & cabling -0%, Power points & lighting -1%, Smoke alarms -4%, EV charger install -4%, Test & tag -10%
   Jobs by suburb (top 8): Bayswater 40, Morley 40, Dianella 39, Malaga 38, Beechboro 33, Balcatta 32, Mirrabooka 32, Scarborough 31
@@ -87,17 +87,17 @@ Tuart Line Electrical Pty Ltd  |  Week of 7 Dec 2026 · demo on synthetic data �
   Callback rate by job type (12 weeks): Solar & battery related 10.3%, Fault finding 10.1%, EV charger install 7.9%, Ceiling fans & aircon circuits 2.1%, Power points & lighting 1.2%, Smoke alarms 0.9%, Commercial maintenance visit 0.0%, Data & cabling 0.0%, Switchboard upgrade 0.0%, Test & tag 0.0%
   Callback rate by electrician (12 weeks): Connor 10.6%, Ravi 5.0%, Jake 4.5%, Dave 3.8%, Mitch 2.8%, Hamish 1.7%, Liam 0.8%
   Average rating by week: 09-21 4.4, 09-28 4.6, 10-05 4.6, 10-12 4.6, 10-19 4.4, 10-26 4.5, 11-02 4.5, 11-09 4.4, 11-16 4.6, 11-23 4.3, 11-30 4.2, 12-07 4.4
-  Notices of Completion overdue (as at): 2  ·  test and tag recalls due in the next 30 days: 5
+  Notices of Completion overdue (as at): 4  ·  test and tag recalls due in the next 30 days: 5
 
 ==============================================================================
 RECONCILIATION RULES R1 to R7
 ==============================================================================
-  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1225 won quotes, 3091 direct bookings, 4507 valued jobs; problems 0/0/0)
-  [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4624 arrivals; problems 0/0)
-  [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4616 jobs, max diff 0.000)
-  [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2887 staff-days; on-site match True, travel within True, within paid True)
+  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1226 won quotes, 3099 direct bookings, 4517 valued jobs; problems 0/0/0)
+  [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4638 arrivals; problems 0/0)
+  [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4630 jobs, max diff 0.000)
+  [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2895 staff-days; on-site match True, travel within True, within paid True)
   [PASS] R5 Every callback points to a completed, earlier parent job (154 callbacks; problems 0)
-  [PASS] R6 Compliance lodged only where required, never before completion (2710 lodged; problems 0)
+  [PASS] R6 Compliance lodged only where required, never before completion (2722 lodged; problems 0)
   [PASS] R7 Nothing already published changes (append-only check against the previous files) (checked 8 tables against published)
 
 ==============================================================================
@@ -109,8 +109,8 @@ STORY CHECKS (the planted patterns must stay visible; warnings, not failures)
   Fans & aircon share of enquiries: summer 27% vs winter 7%
   Commercial enquiries a week: May to Jun 24.8 vs rest of year 15.5
   Team utilisation, last 12 weeks: 74%
-  Work completed in the last 12 months: $1,724.5K ex GST
-  Jobs on hold for parts now: 2
+  Work completed in the last 12 months: $1,725.6K ex GST
+  Jobs on hold for parts now: 0
   No story warnings
 
   Metrics written to data-repo/data/metrics.json
