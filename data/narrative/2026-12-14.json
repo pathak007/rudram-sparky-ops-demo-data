@@ -1,0 +1,53 @@
+{
+  "week_starting": "2026-12-14",
+  "generated": "2026-12-21 06:15",
+  "model": "claude-sonnet-5-5",
+  "as_at": "2026-12-20",
+  "facts": [
+    "Business: Tuart Line Electrical Pty Ltd, a Perth electrical contractor (a sparky business). The week is Monday 14 Dec to Sunday 20 Dec 2026.",
+    "Jobs completed this week: 63, up 7 on last week. Goal: 60 jobs finished a week. Status: On target. Best week in the last 12: 74.",
+    "New enquiries this week: 114, up 35 on last week. Goal: 90 new enquiries a week. Status: On target. Best week in the last 12: 122.",
+    "Median first reply this week: 1.4 hrs, down 0.2 hrs on last week. Goal: Half hear back within 2 hours. Status: On target. This is the best week in the last 12.",
+    "Quote win rate this week: 42%, up 11 pts on last week. Goal: Win nearly 1 in 2 quotes. Status: Watch. Best week in the last 12: 53%.",
+    "Team utilisation this week: 73%, down 3 pts on last week. Goal: 70% to 82% on the tools. Status: On target. Best week in the last 12: 76%.",
+    "Callback rate this week: 5%, up 1 pt on last week. Goal: Under 3 in 100 jobs come back. Status: Off target. Best week in the last 12: 2%.",
+    "Average job value this week: $525, down $81 on last week. Goal: $550 average job. Status: Watch. Best week in the last 12: $636.",
+    "On-time arrival this week: 75%. Goal: 85% on site within 30 mins of booking. Status: Off target.",
+    "Actual vs estimated hours this week: +4%. Goal: Jobs finish within 5% of the estimate. Status: On target.",
+    "Last 12 weeks: 64% of enquiries got a first reply within 4 hrs (goal: 8 in 10 enquiries answered within 4 hours).",
+    "Last 12 weeks: quotes answered within 4 hrs won 50%; quotes answered later won 17%.",
+    "Last 12 weeks: median first reply on Mondays 2.7 hrs, against 1.2 hrs Tuesday to Friday.",
+    "Last 12 weeks: 77% of weekday enquiries arriving after 3pm waited over 4 hrs for a reply, against 9% of those arriving 7am to 3pm.",
+    "Last 12 weeks: quote turnaround averaged 3.5 days (goal: Quotes out within 3 days).",
+    "Last 12 weeks: quote value won $165K, lost $281K.",
+    "Last 12 weeks, quote win rate by source: highest Referral at 57%, lowest Lead site at 22%.",
+    "Last 12 weeks, quote win rate by job type: highest Fault finding at 71%, lowest EV charger install at 31%.",
+    "Last 12 weeks, why quotes were lost: No reply from customer 100, Price 88, Went with another electrician 65, Job postponed or cancelled 53, We were too slow to get back 30.",
+    "Last 12 weeks, actual vs estimated hours: Switchboard upgrade +27%, Fault finding +11% (the job types furthest over estimate)."
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "raw": "{\"points\": [{\"figure\": \"42%\", \"headline\": \"Quote win rate jumped on last week\", \"body\": \"We won 42% of quotes, up 11 pts on last week. That is still short of winning nearly 1 in 2.\"}, {\"figure\": \"77% vs 9%\", \"headline\": \"Afternoon enquiries are left waiting too long\", \"body\": \"Most weekday enquiries after 3pm wait over 4 hrs for a reply, against very few that come in earlier.\"}, {\"figure\": \"50% vs 17%\", \"headline\": \"Clear the inbox before knock off daily\", \"body\": \"Each day before knock off, one person replies to every open enquiry. Quotes answered quickly win far more than late ones.\"}]}",
+      "problems": []
+    }
+  ],
+  "published": true,
+  "points": [
+    {
+      "figure": "42%",
+      "headline": "Quote win rate jumped on last week",
+      "body": "We won 42% of quotes, up 11 pts on last week. That is still short of winning nearly 1 in 2."
+    },
+    {
+      "figure": "77% vs 9%",
+      "headline": "Afternoon enquiries are left waiting too long",
+      "body": "Most weekday enquiries after 3pm wait over 4 hrs for a reply, against very few that come in earlier."
+    },
+    {
+      "figure": "50% vs 17%",
+      "headline": "Clear the inbox before knock off daily",
+      "body": "Each day before knock off, one person replies to every open enquiry. Quotes answered quickly win far more than late ones."
+    }
+  ]
+}

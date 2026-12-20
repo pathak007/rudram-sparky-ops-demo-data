@@ -1,13 +1,13 @@
 SettingKey,Value,Unit,Description
 BusinessName,Tuart Line Electrical Pty Ltd,text,Shown top right of every screen
-PeriodLabel,Week of 7 Dec 2026 · demo on synthetic data · updated daily,text,Shown under the business name
+PeriodLabel,Week of 14 Dec 2026 · demo on synthetic data · updated daily,text,Shown under the business name
 Footer,"Zirrell, the data and AI arm of Rudram. Demo on synthetic data.",text,Footer line on every page
 SimStartDate,2025-07-01,date,First date of simulated history
-ReportWeekStart,2026-12-07,date,Monday of the last complete week
-ReportWeekEnd,2026-12-13,date,Sunday of the last complete week
-TrendStart,2026-09-21,date,First Monday of the trend window
-AsAtDate,2026-12-19,date,"Data is complete to this date; snapshots (backlog, open quotes, overdue) are as at this date"
-DataLastUpdated,2026-12-20 05:59,datetime,When this dataset was generated (Perth time)
+ReportWeekStart,2026-12-14,date,Monday of the last complete week
+ReportWeekEnd,2026-12-20,date,Sunday of the last complete week
+TrendStart,2026-09-28,date,First Monday of the trend window
+AsAtDate,2026-12-20,date,"Data is complete to this date; snapshots (backlog, open quotes, overdue) are as at this date"
+DataLastUpdated,2026-12-21 06:15,datetime,When this dataset was generated (Perth time)
 Industry,electrical,text,Profile used to generate the data
 Seed,67,int,Simulation seed
 TrendWeeks,12,weeks,Weeks shown in trend charts
