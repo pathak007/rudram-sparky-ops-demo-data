@@ -1,4 +1,4 @@
-Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-14 to 2026-12-20  |  as at 2026-12-20  |  generated 2026-12-21 06:15
+Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-14 to 2026-12-20  |  as at 2026-12-21  |  generated 2026-12-22 09:17
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
@@ -22,7 +22,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
        First-Time Fix %                      92%   last week        93%   Watch
        Average Rating                        4.4   last week        4.4   Watch
   TILE Average Job Value                    $525   (money tile 1 of 3)
-  TILE Overdue Invoices (as at)               22   Off target  (money tile 3 of 3, a count)
+  TILE Overdue Invoices (as at)               20   Watch  (money tile 3 of 3, a count)
 
   Goals over the last 12 weeks (weeks on target, best week, this week):
     Everyday 60 jobs finished a week                                         8/12   best        74   now        63
@@ -48,21 +48,21 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
 ==============================================================================
   Enquiries by source:   Google / website 322, Lead site 272, Repeat customer 265, Referral 169, Property manager 141, Builder 102
   Enquiries by job type: Power points & lighting 260, Fault finding 230, Ceiling fans & aircon circuits 227, Smoke alarms 145, Switchboard upgrade 124, EV charger install 100, Solar & battery related 84, Data & cabling 52, Test & tag 49
-  Response time bands:   Under 1 hr 401, 1 to 2 hrs 283, 2 to 4 hrs 125, 4 to 8 hrs 25, 8 to 24 hrs 295, Over 24 hrs 123, No reply yet 19
+  Response time bands:   Under 1 hr 401, 1 to 2 hrs 283, 2 to 4 hrs 125, 4 to 8 hrs 25, 8 to 24 hrs 299, Over 24 hrs 138, No reply yet 0
   Median response Mondays 2.7 hrs vs Tue to Fri 1.2 hrs; over target: after 3pm 77%, 7am to 3pm 9%
   Quote turnaround: average 3.5 days, 0 days 81, 1 days 78, 2 days 78, 3 days 72, 4 days 58, 5 days 70, 6 days 77, 7 days 31
   Win rate by job type:  Fault finding 71%, Test & tag 45%, Ceiling fans & aircon circuits 44%, Power points & lighting 42%, Switchboard upgrade 39%, Smoke alarms 36%, Solar & battery related 33%, Data & cabling 32%, EV charger install 31%
   Win rate by source:    Referral 57%, Repeat customer 46%, Property manager 43%, Builder 42%, Google / website 35%, Lead site 22%
   Win rate when answered within 4 hrs 50% (365 decided) vs slower 17% (185 decided)
   Quote value won $165.3K vs lost $281.1K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 37, 8 to 14 days 20, 15 to 30 days 36, Over 30 days 26  ·  119 open worth $94.6K
+  Open quotes ageing (as at): 0 to 7 days 43, 8 to 14 days 22, 15 to 30 days 35, Over 30 days 27  ·  127 open worth $103.7K
   Lost reasons:          No reply from customer 100, Price 88, Went with another electrician 65, Job postponed or cancelled 53, We were too slow to get back 30
 
 ==============================================================================
 3. JOBS & SCHEDULE  ·  Are jobs getting done on time?
 ==============================================================================
-  Open jobs by status (as at): Scheduled 59, Booked, not yet scheduled 19, In progress 5, On hold, waiting on parts 2, On hold, waiting on customer 1
-  Backlog 9.1 days (365 hrs at 40 hrs a day) · unassigned 19 · compliance overdue 2
+  Open jobs by status (as at): Scheduled 62, Booked, not yet scheduled 18, In progress 4, On hold, waiting on parts 3, On hold, waiting on customer 2
+  Backlog 9.1 days (365 hrs at 40 hrs a day) · unassigned 18 · compliance overdue 2
   On-time arrival: this week 75%, last 12 weeks 85%
   Actual vs estimated hours by job type: Switchboard upgrade +27%, Fault finding +11%, Ceiling fans & aircon circuits +4%, Solar & battery related +2%, Commercial maintenance visit +2%, Data & cabling -0%, Power points & lighting -1%, EV charger install -4%, Smoke alarms -4%, Test & tag -10%
   Jobs by suburb (top 8): Morley 40, Dianella 39, Bayswater 38, Malaga 38, Mirrabooka 34, Ellenbrook 33, Ballajura 32, Scarborough 32
@@ -92,25 +92,25 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
 ==============================================================================
 RECONCILIATION RULES R1 to R7
 ==============================================================================
-  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1244 won quotes, 3117 direct bookings, 4557 valued jobs; problems 0/0/0)
-  [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4674 arrivals; problems 0/0)
-  [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4667 jobs, max diff 0.000)
-  [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2917 staff-days; on-site match True, travel within True, within paid True)
-  [PASS] R5 Every callback points to a completed, earlier parent job (156 callbacks; problems 0)
-  [PASS] R6 Compliance lodged only where required, never before completion (2752 lodged; problems 0)
+  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1245 won quotes, 3133 direct bookings, 4569 valued jobs; problems 0/0/0)
+  [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4689 arrivals; problems 0/0)
+  [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4682 jobs, max diff 0.000)
+  [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2925 staff-days; on-site match True, travel within True, within paid True)
+  [PASS] R5 Every callback points to a completed, earlier parent job (157 callbacks; problems 0)
+  [PASS] R6 Compliance lodged only where required, never before completion (2758 lodged; problems 0)
   [PASS] R7 Nothing already published changes (append-only check against the previous files) (checked 8 tables against published)
 
 ==============================================================================
 STORY CHECKS (the planted patterns must stay visible; warnings, not failures)
 ==============================================================================
   Win rate gap fast vs slow replies (all history): 32 points
-  Callback rate by lead electrician: Connor 9.5%, Dave 3.4%, Mitch 2.9%, Hamish 2.2%, Ravi 2.2%, Jake 2.1%, Liam 1.8%
+  Callback rate by lead electrician: Connor 9.6%, Dave 3.4%, Mitch 2.9%, Hamish 2.2%, Ravi 2.2%, Jake 2.1%, Liam 1.8%
   Job type furthest over estimate (all history): Switchboard upgrade +24%
   Fans & aircon share of enquiries: summer 27% vs winter 7%
   Commercial enquiries a week: May to Jun 24.8 vs rest of year 15.5
   Team utilisation, last 12 weeks: 73%
-  Work completed in the last 12 months: $1,719.5K ex GST
-  Jobs on hold for parts now: 2
+  Work completed in the last 12 months: $1,725.6K ex GST
+  Jobs on hold for parts now: 3
   No story warnings
 
   Metrics written to data-repo/data/metrics.json
