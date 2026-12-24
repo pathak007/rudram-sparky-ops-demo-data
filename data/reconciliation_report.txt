@@ -1,4 +1,4 @@
-Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-14 to 2026-12-20  |  as at 2026-12-23  |  generated 2026-12-24 07:42
+Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-14 to 2026-12-20  |  as at 2026-12-24  |  generated 2026-12-25 07:24
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
@@ -22,7 +22,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
        First-Time Fix %                      92%   last week        93%   Watch
        Average Rating                        4.4   last week        4.4   Watch
   TILE Average Job Value                    $525   (money tile 1 of 3)
-  TILE Overdue Invoices (as at)               19   Watch  (money tile 3 of 3, a count)
+  TILE Overdue Invoices (as at)               20   Watch  (money tile 3 of 3, a count)
 
   Goals over the last 12 weeks (weeks on target, best week, this week):
     Everyday 60 jobs finished a week                                         8/12   best        74   now        63
@@ -55,7 +55,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
   Win rate by source:    Referral 57%, Repeat customer 46%, Property manager 43%, Builder 42%, Google / website 35%, Lead site 22%
   Win rate when answered within 4 hrs 50% (365 decided) vs slower 17% (185 decided)
   Quote value won $165.3K vs lost $281.1K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 50, 8 to 14 days 18, 15 to 30 days 36, Over 30 days 31  ·  135 open worth $106.7K
+  Open quotes ageing (as at): 0 to 7 days 50, 8 to 14 days 18, 15 to 30 days 36, Over 30 days 31  ·  135 open worth $107.1K
   Lost reasons:          No reply from customer 100, Price 88, Went with another electrician 65, Job postponed or cancelled 53, We were too slow to get back 30
 
 ==============================================================================
@@ -97,7 +97,7 @@ RECONCILIATION RULES R1 to R7
   [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4710 jobs, max diff 0.000)
   [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2942 staff-days; on-site match True, travel within True, within paid True)
   [PASS] R5 Every callback points to a completed, earlier parent job (157 callbacks; problems 0)
-  [PASS] R6 Compliance lodged only where required, never before completion (2768 lodged; problems 0)
+  [PASS] R6 Compliance lodged only where required, never before completion (2772 lodged; problems 0)
   [PASS] R7 Nothing already published changes (append-only check against the previous files) (checked 8 tables against published)
 
 ==============================================================================
