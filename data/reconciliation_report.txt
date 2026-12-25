@@ -1,4 +1,4 @@
-Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-14 to 2026-12-20  |  as at 2026-12-24  |  generated 2026-12-25 07:24
+Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-14 to 2026-12-20  |  as at 2026-12-25  |  generated 2026-12-26 07:23
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
@@ -22,7 +22,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
        First-Time Fix %                      92%   last week        93%   Watch
        Average Rating                        4.4   last week        4.4   Watch
   TILE Average Job Value                    $525   (money tile 1 of 3)
-  TILE Overdue Invoices (as at)               20   Watch  (money tile 3 of 3, a count)
+  TILE Overdue Invoices (as at)               23   Off target  (money tile 3 of 3, a count)
 
   Goals over the last 12 weeks (weeks on target, best week, this week):
     Everyday 60 jobs finished a week                                         8/12   best        74   now        63
@@ -55,14 +55,14 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
   Win rate by source:    Referral 57%, Repeat customer 46%, Property manager 43%, Builder 42%, Google / website 35%, Lead site 22%
   Win rate when answered within 4 hrs 50% (365 decided) vs slower 17% (185 decided)
   Quote value won $165.3K vs lost $281.1K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 50, 8 to 14 days 18, 15 to 30 days 36, Over 30 days 31  ·  135 open worth $107.1K
+  Open quotes ageing (as at): 0 to 7 days 46, 8 to 14 days 19, 15 to 30 days 35, Over 30 days 28  ·  128 open worth $103.4K
   Lost reasons:          No reply from customer 100, Price 88, Went with another electrician 65, Job postponed or cancelled 53, We were too slow to get back 30
 
 ==============================================================================
 3. JOBS & SCHEDULE  ·  Are jobs getting done on time?
 ==============================================================================
-  Open jobs by status (as at): Scheduled 60, Booked, not yet scheduled 14, On hold, waiting on parts 4, In progress 3, On hold, waiting on customer 2
-  Backlog 8.4 days (335 hrs at 40 hrs a day) · unassigned 14 · compliance overdue 1
+  Open jobs by status (as at): Scheduled 62, Booked, not yet scheduled 17, On hold, waiting on parts 4, In progress 3, On hold, waiting on customer 2
+  Backlog 9.1 days (363 hrs at 40 hrs a day) · unassigned 17 · compliance overdue 2
   On-time arrival: this week 75%, last 12 weeks 85%
   Actual vs estimated hours by job type: Switchboard upgrade +27%, Fault finding +11%, Ceiling fans & aircon circuits +4%, Solar & battery related +2%, Commercial maintenance visit +2%, Data & cabling -0%, Power points & lighting -1%, EV charger install -4%, Smoke alarms -4%, Test & tag -10%
   Jobs by suburb (top 8): Morley 40, Dianella 39, Bayswater 38, Malaga 38, Mirrabooka 34, Ellenbrook 33, Ballajura 32, Scarborough 32
@@ -87,17 +87,17 @@ Tuart Line Electrical Pty Ltd  |  Week of 14 Dec 2026 · demo on synthetic data 
   Callback rate by job type (12 weeks): Solar & battery related 11.4%, Fault finding 10.8%, EV charger install 5.4%, Ceiling fans & aircon circuits 2.9%, Power points & lighting 1.2%, Smoke alarms 0.9%, Commercial maintenance visit 0.0%, Data & cabling 0.0%, Switchboard upgrade 0.0%, Test & tag 0.0%
   Callback rate by electrician (12 weeks): Connor 10.7%, Dave 5.7%, Ravi 5.6%, Mitch 3.6%, Jake 2.7%, Hamish 2.6%, Liam 0.8%
   Average rating by week: 09-28 4.6, 10-05 4.6, 10-12 4.6, 10-19 4.4, 10-26 4.5, 11-02 4.5, 11-09 4.4, 11-16 4.6, 11-23 4.3, 11-30 4.2, 12-07 4.4, 12-14 4.4
-  Notices of Completion overdue (as at): 1  ·  test and tag recalls due in the next 30 days: 7
+  Notices of Completion overdue (as at): 2  ·  test and tag recalls due in the next 30 days: 7
 
 ==============================================================================
 RECONCILIATION RULES R1 to R7
 ==============================================================================
-  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1251 won quotes, 3149 direct bookings, 4593 valued jobs; problems 0/0/0)
+  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1256 won quotes, 3149 direct bookings, 4598 valued jobs; problems 0/0/0)
   [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4717 arrivals; problems 0/0)
   [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4710 jobs, max diff 0.000)
   [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2942 staff-days; on-site match True, travel within True, within paid True)
   [PASS] R5 Every callback points to a completed, earlier parent job (157 callbacks; problems 0)
-  [PASS] R6 Compliance lodged only where required, never before completion (2772 lodged; problems 0)
+  [PASS] R6 Compliance lodged only where required, never before completion (2774 lodged; problems 0)
   [PASS] R7 Nothing already published changes (append-only check against the previous files) (checked 8 tables against published)
 
 ==============================================================================

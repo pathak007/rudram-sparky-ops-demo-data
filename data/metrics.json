@@ -1,11 +1,11 @@
 {
   "industry": "electrical",
   "business": "Tuart Line Electrical Pty Ltd",
-  "as_at": "2026-12-24",
+  "as_at": "2026-12-25",
   "report_week_start": "2026-12-14",
   "report_week_end": "2026-12-20",
   "trend_start": "2026-09-28",
-  "generated": "2026-12-25 07:24",
+  "generated": "2026-12-26 07:23",
   "rules_failed": [],
   "kpis": {
     "Jobs Completed": {
@@ -249,24 +249,24 @@
       "is_best_week": false
     },
     "Overdue Invoices": {
-      "value": 20.0,
-      "status": "Watch",
-      "display": "20",
+      "value": 23.0,
+      "status": "Off target",
+      "display": "23",
       "as_at": true,
       "goal": "No more than 15 invoices overdue",
       "goal_kind": "Everyday"
     },
     "Backlog Days": {
-      "value": 8.3838,
-      "display": "8.4 days",
+      "value": 9.065,
+      "display": "9.1 days",
       "as_at": true,
       "goal": "3 to 8 days of work booked ahead",
       "goal_kind": "Everyday",
-      "status": "Watch"
+      "status": "Above band"
     },
     "Compliance Overdue": {
-      "value": 1.0,
-      "display": "1",
+      "value": 2.0,
+      "display": "2",
       "as_at": true,
       "goal": "No more than 2 overdue",
       "goal_kind": "Everyday",
@@ -274,32 +274,32 @@
     }
   },
   "snapshot": {
-    "Backlog Days": 8.3838,
-    "Backlog Hours": 335.35,
-    "Unassigned Jobs": 14.0,
-    "Open Quotes": 135.0,
-    "Open Quote Value": 107075.0,
-    "Stale Quotes": 31.0,
-    "Overdue Invoices": 20.0,
-    "Compliance Overdue": 1.0,
+    "Backlog Days": 9.065,
+    "Backlog Hours": 362.6,
+    "Unassigned Jobs": 17.0,
+    "Open Quotes": 128.0,
+    "Open Quote Value": 103360.0,
+    "Stale Quotes": 28.0,
+    "Overdue Invoices": 23.0,
+    "Compliance Overdue": 2.0,
     "jobs_by_status": {
-      "Scheduled": 60,
-      "Booked, not yet scheduled": 14,
+      "Scheduled": 62,
+      "Booked, not yet scheduled": 17,
       "On hold, waiting on parts": 4,
       "In progress": 3,
       "On hold, waiting on customer": 2
     },
     "quote_ageing": {
-      "0 to 7 days": 50,
-      "8 to 14 days": 18,
-      "15 to 30 days": 36,
-      "Over 30 days": 31
+      "0 to 7 days": 46,
+      "8 to 14 days": 19,
+      "15 to 30 days": 35,
+      "Over 30 days": 28
     },
     "quote_ageing_value": {
-      "0 to 7 days": 39565.0,
-      "8 to 14 days": 10630.0,
-      "15 to 30 days": 30220.0,
-      "Over 30 days": 26660.0
+      "0 to 7 days": 38490.0,
+      "8 to 14 days": 10950.0,
+      "15 to 30 days": 29060.0,
+      "Over 30 days": 24860.0
     },
     "Test and Tag Due 30 Days": 7.0
   },
