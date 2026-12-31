@@ -1,4 +1,4 @@
-Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-21 to 2026-12-27  |  as at 2026-12-29  |  generated 2026-12-30 08:21
+Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-21 to 2026-12-27  |  as at 2026-12-30  |  generated 2026-12-31 08:25
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
@@ -22,7 +22,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data 
        First-Time Fix %                     100%   last week        92%   On target
        Average Rating                        4.6   last week        4.4   On target
   TILE Average Job Value                    $536   (money tile 1 of 3)
-  TILE Overdue Invoices (as at)               18   Watch  (money tile 3 of 3, a count)
+  TILE Overdue Invoices (as at)               17   Watch  (money tile 3 of 3, a count)
 
   Goals over the last 12 weeks (weeks on target, best week, this week):
     Everyday 60 jobs finished a week                                         8/12   best        74   now        41
@@ -55,14 +55,14 @@ Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data 
   Win rate by source:    Referral 61%, Repeat customer 47%, Builder 43%, Property manager 41%, Google / website 33%, Lead site 23%
   Win rate when answered within 4 hrs 49% (380 decided) vs slower 19% (189 decided)
   Quote value won $172.3K vs lost $286.9K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 26, 8 to 14 days 21, 15 to 30 days 28, Over 30 days 30  ·  105 open worth $85.7K
+  Open quotes ageing (as at): 0 to 7 days 17, 8 to 14 days 22, 15 to 30 days 29, Over 30 days 32  ·  100 open worth $80.4K
   Lost reasons:          No reply from customer 99, Price 88, Went with another electrician 72, Job postponed or cancelled 55, We were too slow to get back 32
 
 ==============================================================================
 3. JOBS & SCHEDULE  ·  Are jobs getting done on time?
 ==============================================================================
-  Open jobs by status (as at): Scheduled 65, Booked, not yet scheduled 32, On hold, waiting on parts 4, In progress 3, On hold, waiting on customer 2
-  Backlog 11.2 days (449 hrs at 40 hrs a day) · unassigned 32 · compliance overdue 0
+  Open jobs by status (as at): Scheduled 65, Booked, not yet scheduled 35, On hold, waiting on parts 4, In progress 3, On hold, waiting on customer 2
+  Backlog 11.5 days (461 hrs at 40 hrs a day) · unassigned 35 · compliance overdue 0
   On-time arrival: this week 80%, last 12 weeks 84%
   Actual vs estimated hours by job type: Switchboard upgrade +26%, Fault finding +11%, Ceiling fans & aircon circuits +4%, Solar & battery related +3%, Commercial maintenance visit +2%, Data & cabling +1%, Power points & lighting -2%, EV charger install -2%, Smoke alarms -5%, Test & tag -10%
   Jobs by suburb (top 8): Morley 42, Bayswater 39, Dianella 39, Ellenbrook 35, Malaga 35, Mirrabooka 34, Ballajura 31, Beechboro 30
@@ -92,7 +92,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data 
 ==============================================================================
 RECONCILIATION RULES R1 to R7
 ==============================================================================
-  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1273 won quotes, 3149 direct bookings, 4615 valued jobs; problems 0/0/0)
+  [PASS] R1 Every Won quote has exactly one job; every direct booking has one job; no job has a value without a won quote, direct booking, contract or the go-live opening book (1276 won quotes, 3149 direct bookings, 4618 valued jobs; problems 0/0/0)
   [PASS] R2 Arrival >= scheduled start minus 1 hour; completed date >= arrival (4717 arrivals; problems 0/0)
   [PASS] R3 Sum of labour on-site hours per completed job = ActualHours (4710 jobs, max diff 0.000)
   [PASS] R4 Per staff per day: on-site + travel <= paid hours, and labour lines match the timesheet (2942 staff-days; on-site match True, travel within True, within paid True)

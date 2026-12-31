@@ -1,11 +1,11 @@
 {
   "industry": "electrical",
   "business": "Tuart Line Electrical Pty Ltd",
-  "as_at": "2026-12-29",
+  "as_at": "2026-12-30",
   "report_week_start": "2026-12-21",
   "report_week_end": "2026-12-27",
   "trend_start": "2026-10-05",
-  "generated": "2026-12-30 08:21",
+  "generated": "2026-12-31 08:25",
   "rules_failed": [],
   "kpis": {
     "Jobs Completed": {
@@ -249,16 +249,16 @@
       "is_best_week": false
     },
     "Overdue Invoices": {
-      "value": 18.0,
+      "value": 17.0,
       "status": "Watch",
-      "display": "18",
+      "display": "17",
       "as_at": true,
       "goal": "No more than 15 invoices overdue",
       "goal_kind": "Everyday"
     },
     "Backlog Days": {
-      "value": 11.2275,
-      "display": "11.2 days",
+      "value": 11.5338,
+      "display": "11.5 days",
       "as_at": true,
       "goal": "3 to 8 days of work booked ahead",
       "goal_kind": "Everyday",
@@ -274,32 +274,32 @@
     }
   },
   "snapshot": {
-    "Backlog Days": 11.2275,
-    "Backlog Hours": 449.1,
-    "Unassigned Jobs": 32.0,
-    "Open Quotes": 105.0,
-    "Open Quote Value": 85705.0,
-    "Stale Quotes": 30.0,
-    "Overdue Invoices": 18.0,
+    "Backlog Days": 11.5338,
+    "Backlog Hours": 461.35,
+    "Unassigned Jobs": 35.0,
+    "Open Quotes": 100.0,
+    "Open Quote Value": 80410.0,
+    "Stale Quotes": 32.0,
+    "Overdue Invoices": 17.0,
     "Compliance Overdue": 0.0,
     "jobs_by_status": {
       "Scheduled": 65,
-      "Booked, not yet scheduled": 32,
+      "Booked, not yet scheduled": 35,
       "On hold, waiting on parts": 4,
       "In progress": 3,
       "On hold, waiting on customer": 2
     },
     "quote_ageing": {
-      "0 to 7 days": 26,
-      "8 to 14 days": 21,
-      "15 to 30 days": 28,
-      "Over 30 days": 30
+      "0 to 7 days": 17,
+      "8 to 14 days": 22,
+      "15 to 30 days": 29,
+      "Over 30 days": 32
     },
     "quote_ageing_value": {
-      "0 to 7 days": 22475.0,
-      "8 to 14 days": 18200.0,
-      "15 to 30 days": 19765.0,
-      "Over 30 days": 25265.0
+      "0 to 7 days": 16065.0,
+      "8 to 14 days": 18125.0,
+      "15 to 30 days": 19415.0,
+      "Over 30 days": 26805.0
     },
     "Test and Tag Due 30 Days": 10.0
   },
