@@ -1,11 +1,11 @@
 {
   "industry": "electrical",
   "business": "Tuart Line Electrical Pty Ltd",
-  "as_at": "2026-12-31",
+  "as_at": "2027-01-01",
   "report_week_start": "2026-12-21",
   "report_week_end": "2026-12-27",
   "trend_start": "2026-10-05",
-  "generated": "2027-01-01 08:15",
+  "generated": "2027-01-02 08:34",
   "rules_failed": [],
   "kpis": {
     "Jobs Completed": {
@@ -277,9 +277,9 @@
     "Backlog Days": 11.6212,
     "Backlog Hours": 464.85,
     "Unassigned Jobs": 36.0,
-    "Open Quotes": 96.0,
-    "Open Quote Value": 79795.0,
-    "Stale Quotes": 30.0,
+    "Open Quotes": 90.0,
+    "Open Quote Value": 75495.0,
+    "Stale Quotes": 27.0,
     "Overdue Invoices": 17.0,
     "Compliance Overdue": 0.0,
     "jobs_by_status": {
@@ -290,16 +290,16 @@
       "On hold, waiting on customer": 2
     },
     "quote_ageing": {
-      "0 to 7 days": 16,
-      "8 to 14 days": 21,
-      "15 to 30 days": 29,
-      "Over 30 days": 30
+      "0 to 7 days": 10,
+      "8 to 14 days": 25,
+      "15 to 30 days": 28,
+      "Over 30 days": 27
     },
     "quote_ageing_value": {
-      "0 to 7 days": 16360.0,
-      "8 to 14 days": 17660.0,
-      "15 to 30 days": 19560.0,
-      "Over 30 days": 26215.0
+      "0 to 7 days": 11030.0,
+      "8 to 14 days": 21700.0,
+      "15 to 30 days": 18990.0,
+      "Over 30 days": 23775.0
     },
     "Test and Tag Due 30 Days": 10.0
   },

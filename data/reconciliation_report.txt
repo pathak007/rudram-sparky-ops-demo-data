@@ -1,4 +1,4 @@
-Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-21 to 2026-12-27  |  as at 2026-12-31  |  generated 2027-01-01 08:15
+Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data · updated daily  |  report week 2026-12-21 to 2026-12-27  |  as at 2027-01-01  |  generated 2027-01-02 08:34
 
 ==============================================================================
 1. THIS WEEK  ·  Is the work flowing?
@@ -55,7 +55,7 @@ Tuart Line Electrical Pty Ltd  |  Week of 21 Dec 2026 · demo on synthetic data 
   Win rate by source:    Referral 61%, Repeat customer 47%, Builder 43%, Property manager 41%, Google / website 33%, Lead site 23%
   Win rate when answered within 4 hrs 49% (380 decided) vs slower 19% (189 decided)
   Quote value won $172.3K vs lost $286.9K  (money tile 2 of 3)
-  Open quotes ageing (as at): 0 to 7 days 16, 8 to 14 days 21, 15 to 30 days 29, Over 30 days 30  ·  96 open worth $79.8K
+  Open quotes ageing (as at): 0 to 7 days 10, 8 to 14 days 25, 15 to 30 days 28, Over 30 days 27  ·  90 open worth $75.5K
   Lost reasons:          No reply from customer 99, Price 88, Went with another electrician 72, Job postponed or cancelled 55, We were too slow to get back 32
 
 ==============================================================================
